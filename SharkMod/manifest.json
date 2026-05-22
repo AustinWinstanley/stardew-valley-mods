@@ -1,0 +1,12 @@
+{
+  "Name": "Shark Fishing",
+  "Author": "austin",
+  "Version": "1.0.0",
+  "Description": "Adds a rare shark as a catchable ocean fish.",
+  "UniqueID": "austin.SharkFishing",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher",
+    "MinimumVersion": "2.0.0"
+  },
+  "MinimumApiVersion": "3.2.0"
+}
