@@ -6,7 +6,7 @@ A collection of fun Stardew Valley mods built with [SMAPI](https://smapi.io/) an
 
 | Mod | Description |
 |-----|-------------|
-| [SharkMod](./SharkMod/) | Adds sharks as a rare catchable fish in the ocean |
+| [SharkFishing](./SharkFishing/) | Adds sharks as a rare catchable fish in the ocean |
 
 ## Requirements
 

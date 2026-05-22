@@ -1,9 +1,9 @@
 {
   "Name": "Shark Fishing",
-  "Author": "austin",
+  "Author": "Austin Kate Winstanley",
   "Version": "1.0.0",
   "Description": "Adds a rare shark as a catchable ocean fish.",
-  "UniqueID": "austin.SharkFishing",
+  "UniqueID": "cady.SharkFishing",
   "ContentPackFor": {
     "UniqueID": "Pathoschild.ContentPatcher",
     "MinimumVersion": "2.0.0"

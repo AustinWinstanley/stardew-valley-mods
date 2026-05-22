@@ -3,7 +3,7 @@
   "Changes": [
     {
       "Action": "Load",
-      "Target": "Mods/austin.SharkFishing/Fish/Shark",
+      "Target": "Mods/cady.SharkFishing/Fish/Shark",
       "FromFile": "assets/shark.png"
     },
 
@@ -11,7 +11,7 @@
       "Action": "EditData",
       "Target": "Data/Objects",
       "Entries": {
-        "austin.SharkFishing_Shark": {
+        "cady.SharkFishing_Shark": {
           "Name": "Shark",
           "DisplayName": "{{i18n: shark.name}}",
           "Description": "{{i18n: shark.description}}",
@@ -19,7 +19,7 @@
           "Category": -4,
           "Price": 600,
           "Edibility": -300,
-          "Texture": "Mods/austin.SharkFishing/Fish/Shark",
+          "Texture": "Mods/cady.SharkFishing/Fish/Shark",
           "SpriteIndex": 0,
           "ContextTags": [ "color_gray" ]
         }
@@ -30,7 +30,7 @@
       "Action": "EditData",
       "Target": "Data/Fish",
       "Entries": {
-        "austin.SharkFishing_Shark": "Shark/85/dart/36/72/600 2600/summer fall/both/4/0/1.0/4.0/0"
+        "cady.SharkFishing_Shark": "Shark/85/dart/36/72/600 2600/summer fall/both/4/0/1.0/4.0/0"
       }
     },
 
@@ -39,16 +39,16 @@
       "Target": "Data/Locations",
       "TargetField": [ "Beach", "Fish" ],
       "Entries": {
-        "austin.SharkFishing/SharkSummer": {
-          "Id": "austin.SharkFishing/SharkSummer",
-          "ItemId": "(O)austin.SharkFishing_Shark",
+        "cady.SharkFishing/SharkSummer": {
+          "Id": "cady.SharkFishing/SharkSummer",
+          "ItemId": "(O)cady.SharkFishing_Shark",
           "Chance": 0.05,
           "Condition": "LOCATION_SEASON_HERE summer",
           "MinFishingLevel": 6
         },
-        "austin.SharkFishing/SharkFall": {
-          "Id": "austin.SharkFishing/SharkFall",
-          "ItemId": "(O)austin.SharkFishing_Shark",
+        "cady.SharkFishing/SharkFall": {
+          "Id": "cady.SharkFishing/SharkFall",
+          "ItemId": "(O)cady.SharkFishing_Shark",
           "Chance": 0.03,
           "Condition": "LOCATION_SEASON_HERE fall",
           "MinFishingLevel": 6

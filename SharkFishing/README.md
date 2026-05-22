@@ -36,7 +36,7 @@ All values are in `content.json`:
 
 ## Compatibility
 
-Should be compatible with any other mod that doesn't also add an item named `austin.SharkFishing_Shark`.
+Should be compatible with any other mod that doesn't also add an item named `cady.SharkFishing_Shark`.
 
 ## Credits
 
