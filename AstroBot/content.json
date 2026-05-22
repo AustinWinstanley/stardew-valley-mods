@@ -14,7 +14,7 @@
     {
       "Action": "Load",
       "Target": "Characters/Schedules/Astro",
-      "FromFile": "assets/schedules/Astro.txt"
+      "FromFile": "assets/schedules/Astro.json"
     },
     {
       "Action": "Load",
