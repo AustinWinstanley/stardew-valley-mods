@@ -7,6 +7,7 @@ A collection of fun Stardew Valley mods built with [SMAPI](https://smapi.io/) an
 | Mod | Description |
 |-----|-------------|
 | [SharkFishing](./SharkFishing/) | Adds sharks as a rare catchable fish in the ocean |
+| [AstroBot](./AstroBot/) | Adds Astro, a robot NPC who beeps at you on the mountain lake island in summer |
 
 ## Requirements
 

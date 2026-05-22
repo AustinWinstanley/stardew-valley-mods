@@ -13,10 +13,7 @@ This repo contains fun Stardew Valley mods. Each mod lives in its own top-level 
 ```
 stardew-valley-mods/
 ├── SharkFishing/      # Adds sharks as a catchable ocean fish
-│   ├── manifest.json  # SMAPI mod metadata and Content Patcher dependency
-│   ├── content.json   # Content Patcher patches (objects, fish, locations)
-│   ├── i18n/          # Localisation strings
-│   └── assets/        # Sprites (16×16 RGBA PNGs)
+├── AstroBot/          # Adds Astro, an ambient robot NPC on the mountain lake island
 └── ...                # Future mods follow the same pattern
 ```
 

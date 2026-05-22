@@ -1,0 +1,12 @@
+{
+  "Name": "Astro Bot",
+  "Author": "Crew Winstanley",
+  "Version": "1.0.0",
+  "Description": "Adds Astro, a friendly robot who hangs out on the mountain lake island in summer afternoons and beeps at you.",
+  "UniqueID": "cady.AstroBot",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher",
+    "MinimumVersion": "2.0.0"
+  },
+  "MinimumApiVersion": "3.2.0"
+}

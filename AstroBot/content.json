@@ -1,0 +1,52 @@
+{
+  "Format": "2.0.0",
+  "Changes": [
+    {
+      "Action": "Load",
+      "Target": "Characters/Astro",
+      "FromFile": "assets/astro.png"
+    },
+    {
+      "Action": "Load",
+      "Target": "Portraits/Astro",
+      "FromFile": "assets/astro_portrait.png"
+    },
+    {
+      "Action": "Load",
+      "Target": "Characters/Schedules/Astro",
+      "FromFile": "assets/schedules/Astro.txt"
+    },
+    {
+      "Action": "Load",
+      "Target": "Characters/Dialogue/Astro",
+      "FromFile": "assets/dialogue/Astro.json"
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "Entries": {
+        "Astro": {
+          "DisplayName": "{{i18n: astro.name}}",
+          "BirthSeason": "Summer",
+          "BirthDay": 15,
+          "Gender": "Male",
+          "Age": "Adult",
+          "HomeRegion": "Mountain",
+          "Home": [
+            {
+              "Id": "Default",
+              "Location": "Mountain",
+              "Tile": { "X": 65, "Y": 14 },
+              "Direction": "Down"
+            }
+          ],
+          "SocialAnxiety": "Neutral",
+          "Optimism": "Positive",
+          "CanBeRomanced": false,
+          "ExcludeFromRandomGifts": true,
+          "ExcludeFromSocialPage": true
+        }
+      }
+    }
+  ]
+}

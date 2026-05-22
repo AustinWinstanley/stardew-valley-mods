@@ -1,0 +1,25 @@
+{
+  "Mon": "Beep boop!",
+  "Tue": "Bweeep!",
+  "Wed": "Beep. Beep. Boop.",
+  "Thu": "BWEEEEP!",
+  "Fri": "...boop.",
+  "Sat": "Beeep boop boop!",
+  "Sun": "Beeeeeep.",
+
+  "summer_Mon": "Beep boop! *gazes at the lake*",
+  "summer_Tue": "Bweeep... *tilts head at the water* Beep.",
+  "summer_Wed": "Beep. Boop. Beeeep. *happy robot noises*",
+  "summer_Thu": "BWEEEEP! *waves enthusiastically*",
+  "summer_Fri": "...beep. *watches a duck float by*",
+  "summer_Sat": "Beeep boop boop! *spins in a small circle*",
+  "summer_Sun": "Beeeeeep. *sits very still, enjoying the afternoon*",
+
+  "fall": "Beep? *looks confused at the falling leaves*",
+  "spring": "Boop? *emerges from somewhere*",
+  "winter": "Beeeep. *shivers somehow*",
+
+  "reject": "Beep.",
+  "badGift": "...boop.",
+  "goodGift": "BWEEEEP!"
+}
